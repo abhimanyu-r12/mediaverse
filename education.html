@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediaVerse — Educational Module</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/education.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-seal">M</span>
+        <span>MediaVerse</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a href="index.html" class="nav-link">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="story.html" class="nav-link">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            Digital Story
+          </a>
+        </li>
+        <li>
+          <a href="education.html" class="nav-link active">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            Education
+          </a>
+        </li>
+        <li>
+          <a href="promo.html" class="nav-link">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            Promotion
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="education" class="section education-section">
+    <div class="section-header">
+      <div class="section-tag">Theme 02 · Interactive Curriculum</div>
+      <h2 class="section-title">
+        <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        Educational Module
+      </h2>
+      <p class="section-desc">Study the core pillars of digital multimedia through interactive demonstrations, then complete the quiz.</p>
+    </div>
+
+    <div class="edu-wrapper">
+
+      <aside class="edu-sidebar">
+        <div class="edu-progress-wrap">
+          <span class="edu-progress-label">Course Progress</span>
+          <div class="edu-progress-track">
+            <div class="edu-progress-fill" id="eduProgressFill"></div>
+          </div>
+          <span class="edu-progress-pct" id="eduProgressPct">0%</span>
+        </div>
+        <ul class="edu-nav" id="eduNav">
+          <li class="edu-nav-item active" data-lesson="0">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            <span>What is Multimedia?</span>
+            <span class="lesson-status" id="ls0">[•]</span>
+          </li>
+          <li class="edu-nav-item" data-lesson="1">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>Images &amp; Graphics</span>
+            <span class="lesson-status" id="ls1">[ ]</span>
+          </li>
+          <li class="edu-nav-item" data-lesson="2">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            <span>Audio in Multimedia</span>
+            <span class="lesson-status" id="ls2">[ ]</span>
+          </li>
+          <li class="edu-nav-item" data-lesson="3">
+            <svg class="icon" viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            <span>Video &amp; Animation</span>
+            <span class="lesson-status" id="ls3">[ ]</span>
+          </li>
+          <li class="edu-nav-item" data-lesson="4">
+            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span>Knowledge Quiz</span>
+            <span class="lesson-status" id="ls4">[ ]</span>
+          </li>
+        </ul>
+      </aside>
+
+      <div class="edu-content" id="eduContent">
+
+        <!-- Lesson 0 -->
+        <div class="lesson active" data-lesson="0">
+          <h3 class="lesson-title">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            What is Multimedia?
+          </h3>
+          <div class="lesson-body">
+            <p>
+              <strong>Multimedia</strong> is the integration of multiple forms of media content — text, images, audio, video, and animation — to communicate ideas interactively and clearly.
+            </p>
+            <div class="info-box">
+              <strong>Key Elements of Multimedia</strong>
+              <ul>
+                <li><strong>Text</strong> — the foundation of communication</li>
+                <li><strong>Images</strong> — raster (PNG/JPEG) and vector (SVG)</li>
+                <li><strong>Audio</strong> — music, narration, sound effects</li>
+                <li><strong>Video</strong> — moving image sequences</li>
+                <li><strong>Animation</strong> — time-based motion</li>
+                <li><strong>Interactivity</strong> — user-driven navigation</li>
+              </ul>
+            </div>
+            <div class="media-demo">
+              <div class="mm-element-card">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                Text
+              </div>
+              <div class="mm-element-card">
+                <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                Image
+              </div>
+              <div class="mm-element-card">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                Audio
+              </div>
+              <div class="mm-element-card">
+                <svg class="icon" viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+                Video
+              </div>
+              <div class="mm-element-card">
+                <svg class="icon" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                Animation
+              </div>
+            </div>
+            <p>Multimedia applications serve education, storytelling, journalism, and product engineering.</p>
+          </div>
+          <button class="lesson-next-btn" data-next="1">
+            Next Lesson
+            <svg class="icon" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+        <!-- Lesson 1 -->
+        <div class="lesson" data-lesson="1">
+          <h3 class="lesson-title">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            Images &amp; Graphics
+          </h3>
+          <div class="lesson-body">
+            <p>Digital images fall into two fundamental categories:</p>
+            <div class="compare-grid">
+              <div class="compare-card raster">
+                <h4>Raster (Bitmap)</h4>
+                <div class="pixel-demo" id="pixelDemo"></div>
+                <ul>
+                  <li>Made of pixels on a fixed grid</li>
+                  <li>Formats: JPEG, PNG, GIF, WebP</li>
+                  <li>Loses quality when scaled up</li>
+                  <li>Best for photos &amp; complex textures</li>
+                </ul>
+              </div>
+              <div class="compare-card vector">
+                <h4>Vector</h4>
+                <svg class="vector-demo" viewBox="0 0 100 80" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="50" cy="40" r="30" fill="none" stroke="#003153" stroke-width="3"/>
+                  <polygon points="50,15 70,55 30,55" fill="#E85D35" stroke="#0D0D15" stroke-width="2"/>
+                  <circle cx="50" cy="40" r="7" fill="#F0E3CE" stroke="#0D0D15" stroke-width="2"/>
+                </svg>
+                <ul>
+                  <li>Defined by mathematical paths</li>
+                  <li>Formats: SVG, AI, EPS</li>
+                  <li>Scales infinitely without loss</li>
+                  <li>Best for woodblock prints &amp; logos</li>
+                </ul>
+              </div>
+            </div>
+            <div class="info-box ochre">
+              <strong>Color Models:</strong> RGB (screens — additive) vs CMYK (print — subtractive). Web uses <code>#HEX</code>, <code>rgb()</code>, and <code>hsl()</code>.
+            </div>
+          </div>
+          <button class="lesson-next-btn" data-next="2">
+            Next Lesson
+            <svg class="icon" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+        <!-- Lesson 2 -->
+        <div class="lesson" data-lesson="2">
+          <h3 class="lesson-title">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            Audio in Multimedia
+          </h3>
+          <div class="lesson-body">
+            <p>Audio adds pacing, emotion, and acoustic context to any multimedia experience.</p>
+            <div class="audio-wave-demo" id="audioWaveDemo">
+              <canvas id="waveCanvas" width="500" height="110"></canvas>
+              <button class="wave-btn" id="wavePlayBtn">
+                <svg class="icon" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Animate Waveform
+              </button>
+            </div>
+            <div class="compare-grid">
+              <div class="compare-card">
+                <h4>Audio Concepts</h4>
+                <ul>
+                  <li><strong>Sample Rate</strong> — 44.1 kHz (CD quality)</li>
+                  <li><strong>Bit Depth</strong> — 16-bit or 24-bit</li>
+                  <li><strong>Channels</strong> — Mono (1) or Stereo (2)</li>
+                  <li><strong>Compression</strong> — lossy vs lossless</li>
+                </ul>
+              </div>
+              <div class="compare-card">
+                <h4>File Formats</h4>
+                <ul>
+                  <li><strong>MP3</strong> — lossy, small, universal</li>
+                  <li><strong>WAV</strong> — lossless, uncompressed</li>
+                  <li><strong>OGG</strong> — open, good quality</li>
+                  <li><strong>AAC</strong> — efficient streaming</li>
+                  <li><strong>FLAC</strong> — lossless, compressed</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <button class="lesson-next-btn" data-next="3">
+            Next Lesson
+            <svg class="icon" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+        <!-- Lesson 3 -->
+        <div class="lesson" data-lesson="3">
+          <h3 class="lesson-title">
+            <svg class="icon" viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            Video &amp; Animation
+          </h3>
+          <div class="lesson-body">
+            <p>Video is a sequence of frames displayed rapidly to create the illusion of continuous motion.</p>
+            <div class="fps-demo">
+              <label for="fpsSlider">Frame Rate: <strong id="fpsLabel">24</strong> fps</label>
+              <input type="range" id="fpsSlider" min="1" max="60" value="24" class="fps-range"/>
+              <div class="fps-preview" id="fpsPreview">
+                <div class="fps-ball" id="fpsBall"></div>
+              </div>
+              <p class="fps-desc" id="fpsDesc">Cinema standard — smooth motion.</p>
+            </div>
+            <div class="compare-grid">
+              <div class="compare-card">
+                <h4>Video Formats</h4>
+                <ul>
+                  <li><strong>MP4 (H.264)</strong> — universal web</li>
+                  <li><strong>WebM</strong> — open web standard</li>
+                  <li><strong>MOV</strong> — Apple ProRes</li>
+                  <li><strong>AVI</strong> — Windows legacy</li>
+                </ul>
+              </div>
+              <div class="compare-card">
+                <h4>Animation Types</h4>
+                <ul>
+                  <li><strong>CSS Animations</strong> — keyframes</li>
+                  <li><strong>SVG Animation</strong> — vector motion</li>
+                  <li><strong>Canvas 2D</strong> — pixel drawing</li>
+                  <li><strong>WebGL</strong> — 3D GPU rendering</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <button class="lesson-next-btn" data-next="4">
+            Start Quiz
+            <svg class="icon" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+        <!-- Lesson 4 — QUIZ -->
+        <div class="lesson" data-lesson="4">
+          <h3 class="lesson-title">
+            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            Knowledge Quiz
+          </h3>
+          <div class="quiz-wrapper" id="quizWrapper">
+            <div class="quiz-header">
+              <span class="quiz-q-num" id="quizQNum">Question 1 of 5</span>
+              <div class="quiz-score-bar">
+                <div class="quiz-score-fill" id="quizScoreFill"></div>
+              </div>
+            </div>
+            <div class="quiz-question-area" id="quizArea"></div>
+            <div class="quiz-result" id="quizResult" style="display:none"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-seal">M</span>
+          <span>MediaVerse</span>
+        </div>
+        <p class="footer-sub">Multimedia Lab Project · Week 13–14 · Vanilla HTML / CSS / JS</p>
+      </div>
+      <div class="footer-tags">
+        <span class="ftag">Digital Story</span>
+        <span class="ftag">Education</span>
+        <span class="ftag">Product Promotion</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 MediaVerse — Ukiyo-e Woodblock Revival</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/app.js"></script>
+  <script src="js/education.js"></script>
+</body>
+</html>

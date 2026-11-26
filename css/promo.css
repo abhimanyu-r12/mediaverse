@@ -1,0 +1,439 @@
+/* ══════════════════════════════════════════════════════════════
+   PRODUCT PROMOTION — Ukiyo-e Woodblock Revival
+   css/promo.css
+══════════════════════════════════════════════════════════════ */
+
+.promo-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  max-width: var(--container);
+  margin: 0 auto 60px;
+  align-items: center;
+}
+
+/* Product woodblock frame */
+.promo-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-stage {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 1 / 1;
+  background: var(--prussian);
+  border: var(--border-ink);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-print);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-svg {
+  width: 85%;
+  height: 85%;
+}
+
+.product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.led-blink {
+  animation: led-pulse 2s ease-in-out infinite;
+}
+
+@keyframes led-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.35; }
+}
+
+/* Product Info */
+.promo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  background: var(--ochre);
+  border: var(--border-ink);
+  color: var(--bg);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.promo-product-name {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.promo-tagline {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.promo-desc {
+  color: var(--ink-muted);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin-bottom: 24px;
+}
+
+/* Features grid (2 columns, no 3-equal-column) */
+.promo-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.pf-feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--bg-panel);
+  border: var(--border-ink);
+  padding: 10px 14px;
+  border-radius: var(--radius);
+}
+
+.pf-feature .icon {
+  color: var(--prussian);
+}
+
+/* Pricing */
+.promo-pricing {
+  margin-bottom: 24px;
+}
+
+.promo-price {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.price-old {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  color: var(--ink-muted);
+  text-decoration: line-through;
+}
+
+.price-new {
+  font-family: var(--font-mono);
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.price-badge {
+  font-family: var(--font-mono);
+  background: var(--prussian);
+  color: var(--bg);
+  border: var(--border-thin);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.promo-cta-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cta-btn.ordered {
+  background: var(--semantic-ok);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+/* Stats — 4-column asymmetric/2x2 on tablet */
+.promo-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: var(--container);
+  margin: 0 auto 60px;
+}
+
+.stat-card {
+  background: var(--bg-panel);
+  border: var(--border-ink);
+  border-radius: var(--radius);
+  padding: 24px 18px;
+  text-align: center;
+  box-shadow: var(--shadow-print);
+}
+
+.stat-num {
+  font-family: var(--font-mono);
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.stat-label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* Video section */
+.video-section {
+  max-width: 960px;
+  margin: 0 auto 60px;
+}
+
+.video-section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.video-wrapper {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: var(--border-ink);
+  box-shadow: var(--shadow-print);
+  background: var(--prussian);
+}
+
+.video-placeholder {
+  position: relative;
+  height: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  padding: 40px;
+  background: var(--prussian);
+  color: var(--bg);
+}
+
+.vp-bg h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--bg);
+  margin-top: 10px;
+}
+
+.vp-bg p {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #C9B99F;
+  margin-top: 6px;
+}
+
+.vp-play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--accent);
+  border: var(--border-ink);
+  color: var(--bg);
+  padding: 12px 26px;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-print);
+  transition: background-color 200ms ease-out, transform 200ms ease-out;
+}
+
+.vp-play-btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.video-embed-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+}
+
+.video-embed-container iframe,
+.video-embed-container video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  background: var(--ink);
+}
+
+.video-close-btn {
+  position: absolute;
+  top: 12px; right: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-panel);
+  color: var(--ink);
+  border: var(--border-ink);
+  padding: 6px 14px;
+  border-radius: var(--radius);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  z-index: 10;
+}
+
+.video-close-btn:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+/* Testimonials */
+.testimonials {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.testimonials-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.testimonials-viewport {
+  overflow: hidden;
+  border: var(--border-ink);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-print);
+  background: var(--bg-panel);
+}
+
+.testimonials-track {
+  display: flex;
+  transition: transform 300ms var(--ease-out);
+}
+
+.testimonial-card {
+  min-width: 100%;
+  padding: 36px 28px;
+  text-align: center;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.t-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--prussian);
+  color: var(--bg);
+  border: var(--border-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.t-text {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--ink);
+  font-style: italic;
+  max-width: 56ch;
+}
+
+.t-author {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.t-stars {
+  display: inline-flex;
+  gap: 4px;
+  color: var(--ochre);
+}
+
+.testimonial-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.tc-btn {
+  background: var(--bg-panel);
+  border: var(--border-ink);
+  color: var(--ink);
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 200ms ease-out, color 200ms ease-out;
+}
+
+.tc-btn:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.tc-dots {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.tc-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--bg-panel);
+  border: var(--border-ink);
+  cursor: pointer;
+}
+
+.tc-dot.active {
+  background: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .promo-hero { grid-template-columns: 1fr; gap: 28px; }
+  .promo-visual { order: -1; }
+  .promo-stats { grid-template-columns: 1fr 1fr; }
+  .promo-features { grid-template-columns: 1fr; }
+  .video-placeholder { height: 280px; }
+}

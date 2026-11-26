@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediaVerse — Digital Story</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/story.css" />
+</head>
+
+<body>
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-seal">M</span>
+        <span>MediaVerse</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a href="index.html" class="nav-link">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="story.html" class="nav-link active">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+            </svg>
+            Digital Story
+          </a>
+        </li>
+        <li>
+          <a href="education.html" class="nav-link">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+            Education
+          </a>
+        </li>
+        <li>
+          <a href="promo.html" class="nav-link">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+              <circle cx="12" cy="13" r="4" />
+            </svg>
+            Promotion
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="story" class="section story-section">
+    <div class="section-header">
+      <div class="section-tag">Theme 01 · Interactive Narrative</div>
+      <h2 class="section-title">
+        <svg class="icon icon-lg" viewBox="0 0 24 24">
+          <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+          <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+        </svg>
+        Digital Story: The Last Mission
+      </h2>
+      <p class="section-desc">Step through five woodblock-styled plates chronicling Commander Ayla's voyage beyond the
+        Kuiper Belt.</p>
+    </div>
+
+    <div class="story-wrapper">
+      <div class="story-progress">
+        <div class="story-progress-bar" id="storyProgressBar"></div>
+      </div>
+      <div class="scene-indicators" id="sceneIndicators"></div>
+
+      <div class="story-stage" id="storyStage">
+
+        <!-- SCENE 0 -->
+        <div class="scene active" data-scene="0">
+          <div class="scene-art-panel plate-0">
+            <svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="265" cy="95" r="42" fill="#E85D35" stroke="#0D0D15" stroke-width="3" />
+              <path d="M0 280 Q110 220 220 265 T360 250 L360 360 L0 360 Z" fill="#2A4056" stroke="#0D0D15"
+                stroke-width="3" />
+              <path d="M180 90 L215 190 L180 170 L145 190 Z" fill="#F0E3CE" stroke="#0D0D15" stroke-width="3" />
+              <path d="M168 182 L180 235 L192 182" fill="#CC7722" stroke="#0D0D15" stroke-width="2.5" />
+              <circle cx="70" cy="70" r="3" fill="#F0E3CE" />
+              <circle cx="110" cy="45" r="2.5" fill="#F0E3CE" />
+              <circle cx="310" cy="180" r="3" fill="#F0E3CE" />
+            </svg>
+          </div>
+          <div class="scene-content">
+            <span class="scene-plate-id">Plate 01 of 05</span>
+            <h3 class="scene-title">The Last Mission</h3>
+            <p class="scene-text">
+              In the year 2147, Commander Ayla boards the <em>Horizon One</em> —
+              humanity's final deep-space probe. Her mission: reach the signal
+              source beyond the Kuiper Belt, alone.
+            </p>
+          </div>
+        </div>
+
+        <!-- SCENE 1 -->
+        <div class="scene" data-scene="1">
+          <div class="scene-art-panel plate-1">
+            <img src="images/takeoff.jpg" alt="">
+            <path d="M-20 220 Q120 120 240 190 T380 110" fill="none" stroke="#CC7722" stroke-width="18" />
+            <path d="M-20 245 Q120 145 240 215 T380 135" fill="none" stroke="#F0E3CE" stroke-width="4" />
+            <circle cx="180" cy="180" r="54" fill="#003153" stroke="#0D0D15" stroke-width="3" />
+            <ellipse cx="180" cy="180" rx="95" ry="22" fill="none" stroke="#E85D35" stroke-width="4"
+              transform="rotate(-22 180 180)" />
+            </svg>
+          </div>
+          <div class="scene-content">
+            <span class="scene-plate-id">Plate 02 of 05</span>
+            <h3 class="scene-title">Into the Void</h3>
+            <p class="scene-text">
+              Months passed. The comms array went silent three weeks out.
+              Ayla documented everything — sketches, voice logs, star charts —
+              an archive for whoever came next.
+            </p>
+          </div>
+        </div>
+
+        <!-- SCENE 2 -->
+        <div class="scene" data-scene="2">
+          <div class="scene-art-panel plate-2">
+            <img src="images/kyperbelt.jpeg" alt="">
+            <polygon points="180,45 305,180 180,315 55,180" fill="#003153" stroke="#F0E3CE" stroke-width="3" />
+            <polygon points="180,95 255,180 180,265 105,180" fill="#2A4056" stroke="#CC7722" stroke-width="3" />
+            <circle cx="180" cy="180" r="28" fill="#E85D35" stroke="#0D0D15" stroke-width="3" />
+            </svg>
+          </div>
+          <div class="scene-content">
+            <span class="scene-plate-id">Plate 03 of 05</span>
+            <h3 class="scene-title">The Signal</h3>
+            <p class="scene-text">
+              Then it appeared: a perfect geometric structure,
+              40 kilometres across, orbiting nothing. The signal
+              was not a distress call. It was an <em>invitation</em>.
+            </p>
+          </div>
+        </div>
+
+        <!-- SCENE 3 -->
+        <div class="scene" data-scene="3">
+          <div class="scene-art-panel plate-3">
+            <img src="images/mot.png" alt="">
+            <circle cx="180" cy="180" r="130" fill="none" stroke="#F0E3CE" stroke-width="3" />
+            <circle cx="180" cy="180" r="95" fill="none" stroke="#CC7722" stroke-width="4" />
+            <circle cx="180" cy="180" r="60" fill="#2A4056" stroke="#0D0D15" stroke-width="3" />
+            <circle cx="180" cy="180" r="26" fill="#E85D35" stroke="#0D0D15" stroke-width="3" />
+            </svg>
+          </div>
+          <div class="scene-content">
+            <span class="scene-plate-id">Plate 04 of 05</span>
+            <h3 class="scene-title">First Contact</h3>
+            <p class="scene-text">
+              Ayla docked. The interior was warm — lit by bioluminescence that
+              pulsed in rhythm with her heartbeat. She was not afraid.
+              She was <em>home</em>.
+            </p>
+          </div>
+        </div>
+
+        <!-- SCENE 4 -->
+        <div class="scene" data-scene="4">
+          <div class="scene-art-panel plate-4">
+            <img src="images/hailmary.png" alt="">
+            <circle cx="180" cy="210" r="90" fill="#E85D35" stroke="#0D0D15" stroke-width="3.5" />
+            <path d="M0 245 Q90 215 180 245 T360 235 L360 360 L0 360 Z" fill="#003153" stroke="#0D0D15"
+              stroke-width="3" />
+            <path d="M0 295 Q120 270 240 295 T360 285 L360 360 L0 360 Z" fill="#2A4056" stroke="#0D0D15"
+              stroke-width="3" />
+            </svg>
+          </div>
+          <div class="scene-content">
+            <span class="scene-plate-id">Plate 05 of 05</span>
+            <h3 class="scene-title">A New Chapter</h3>
+            <p class="scene-text">
+              Her final log transmission reached Earth seventeen years later.
+              Three words that changed everything:
+            </p>
+            <blockquote class="finale-quote">"We are not alone."</blockquote>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="story-controls">
+        <button class="story-btn" id="storyPrev" disabled>
+          <svg class="icon" viewBox="0 0 24 24">
+            <line x1="19" y1="12" x2="5" y2="12" />
+            <polyline points="12 19 5 12 12 5" />
+          </svg>
+          Prev
+        </button>
+        <span class="scene-counter" id="sceneCounter">Scene 1 of 5</span>
+        <button class="story-btn" id="storyNext">
+          Next
+          <svg class="icon" viewBox="0 0 24 24">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="story-audio-wrap">
+        <button class="audio-btn" id="storyAudioBtn">
+          <svg class="icon" viewBox="0 0 24 24">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+          </svg>
+          Ambient Sound: Off
+        </button>
+        <audio id="storyAudio" loop></audio>
+        <span class="audio-hint">Web Audio API synthesized drone atmosphere</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-seal">M</span>
+          <span>MediaVerse</span>
+        </div>
+        <p class="footer-sub">Multimedia Lab Project · Week 13–14 · Vanilla HTML / CSS / JS</p>
+      </div>
+      <div class="footer-tags">
+        <span class="ftag">Digital Story</span>
+        <span class="ftag">Education</span>
+        <span class="ftag">Product Promotion</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 MediaVerse — Ukiyo-e Woodblock Revival</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/app.js"></script>
+  <script src="js/story.js"></script>
+</body>
+
+</html>
